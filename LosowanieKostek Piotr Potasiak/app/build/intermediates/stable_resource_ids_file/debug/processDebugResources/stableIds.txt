@@ -1,8 +1,0 @@
-pl.example.losowaniekostek:style/AppTheme = 0x7f030000
-pl.example.losowaniekostek:id/textViewWyniki = 0x7f010005
-pl.example.losowaniekostek:id/gridKostki = 0x7f010004
-pl.example.losowaniekostek:id/editTextLiczbaKostek = 0x7f010003
-pl.example.losowaniekostek:id/buttonRosnaco = 0x7f010002
-pl.example.losowaniekostek:layout/activity_main = 0x7f020000
-pl.example.losowaniekostek:id/buttonMalejaco = 0x7f010001
-pl.example.losowaniekostek:id/buttonLosuj = 0x7f010000
