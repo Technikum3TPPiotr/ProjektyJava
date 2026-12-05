@@ -1,0 +1,10 @@
+R_DEF: Internal format may change without notice
+local
+id buttonLosuj
+id buttonMalejaco
+id buttonRosnaco
+id editTextLiczbaKostek
+id gridKostki
+id textViewWyniki
+layout activity_main
+style AppTheme
