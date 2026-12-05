@@ -1,0 +1,56 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@drawable/tlo1">
+
+    <LinearLayout
+        android:id="@+id/cardLayou"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:background="@color/card_bg">
+
+
+        <Button
+            android:id="@+id/btnChangeText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Zmień tekst"/>
+
+        <Button
+            android:id="@+id/btnChangeColor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Zmień kolor tekstu"/>
+
+        <Button
+            android:id="@+id/btnChangeBg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Zmień tło"/>
+
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchNight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Tryb nocny"
+            android:textColor="@color/text_color"
+            app:showText="false"/>
+
+
+    </LinearLayout>
+
+</LinearLayout>
